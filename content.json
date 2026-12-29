@@ -4,75 +4,75 @@
     {
       "slug": "home",
       "menu": "Home",
-      "titel": "Voor altijd die ene blik",
+      "titel": "Zie je hem al aan je muur hangen?",
       "foto": "",
-      "tekst": "<p>Die scheve kop wanneer je zijn naam zegt. De zachte ogen na een lange wandeling. Het zijn de kleine dingen die jouw hond tot jouw hond maken.</p><p>Studio Kwispel legt ze vast in rustige, tijdloze portretten die een mooie plek aan de muur verdienen.</p>",
+      "tekst": "<p>Stel je eens voor: je loopt de kamer in en daar kijkt hij je aan. Je voelt meteen weer die zachte vacht onder je hand en hoort dat blije getrippel bij de deur. En ja hoor, daar is die glimlach van jou.</p><p>Dát is wat ik maak. Geen stijve plaatjes, wel je eigen vrolijke, eigenwijze, heerlijke hond. Kijk gerust rond en merk maar welke foto jou het eerst laat denken: zo wil ik de mijne ook.</p>",
       "stock": "https://images.pexels.com/photos/32679473/pexels-photo-32679473.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "intro": "Verfijnde hondenfotografie in natuurlijk licht."
+      "intro": "Die kop, die oren, die blik waarmee hij alles van je gedaan krijgt. Ik vang hem voor je."
     },
     {
       "slug": "shoots",
       "menu": "Fotoshoots",
-      "titel": "Fotoshoots",
+      "titel": "Welke kwispel past bij jullie?",
       "foto": "",
-      "tekst": "<p>Van een stil portret in het avondlicht tot volle vaart door het gras: kies de shoot die bij jullie past. Twijfel je? Dan denk ik graag met je mee.</p>",
+      "tekst": "<p>Misschien zie je het al voor je: hij in het gouden avondlicht, of met vier poten los van de grond. Voel maar welke bij jullie past. Weet je het nog niet? Gezellig, dan zoeken we het samen uit.</p>",
       "stock": "https://images.pexels.com/photos/8081421/pexels-photo-8081421.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "intro": "Elke hond heeft een eigen verhaal. Wij nemen de tijd om het te vertellen."
+      "intro": "Dromer, stuiterbal of kersverse pup: ik heb er zin in."
     },
     {
       "slug": "portret",
       "menu": "Portretshoot",
-      "titel": "Portretshoot",
+      "titel": "Die blik. Precies die.",
       "foto": "",
-      "tekst": "<p>In ongeveer 45 minuten maken we op een mooie plek buiten portretten waarin je hond helemaal zichzelf is. Poseren hoeft hij niet te kunnen; met geduld en iets lekkers komen we een heel eind.</p><p>Je ontvangt 10 zorgvuldig bewerkte foto's in een online galerij.</p>",
+      "tekst": "<p>Ken je dat moment waarop hij je aankijkt en alles even stil is? Daar ga ik voor. In ongeveer 45 minuten zoek ik met jullie een heerlijk plekje buiten. Je hoort de blaadjes ritselen, hij snuffelt, jij ontspant, en ondertussen klik ik.</p><p>Poseren hoeft hij niet te kunnen, dat regel ik met geduld, gekke geluidjes en iets lekkers. Daarna geniet je van 10 bewerkte foto's in je eigen online galerij.</p>",
       "stock": "https://images.pexels.com/photos/40009093/pexels-photo-40009093.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "intro": "Rust, zacht licht en alle aandacht voor zijn karakter."
+      "intro": "Even rust, mooi licht en alle aandacht voor die snoet."
     },
     {
       "slug": "actie",
       "menu": "Actieshoot",
-      "titel": "Actieshoot",
+      "titel": "Oren in de wind!",
       "foto": "",
-      "tekst": "<p>Voor de hond die niet stil wil zitten, en dat ook niet hoeft. In ongeveer 60 minuten vangen we hem tijdens het rennen, springen en spelen.</p><p>Je ontvangt 15 zorgvuldig bewerkte foto's in een online galerij.</p>",
+      "tekst": "<p>Hoor je die poten al over het gras roffelen? Tong uit zijn bek, oren alle kanten op, puur geluk. In ongeveer 60 minuten gooi je, roep je en lach je, en ik vang precies die vliegende momenten.</p><p>Stilzitten? Niet nodig. Je krijgt 15 bewerkte foto's waarbij je de modder bijna weer ruikt.</p>",
       "stock": "https://images.pexels.com/photos/9863520/pexels-photo-9863520.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "intro": "Wapperende oren en pure levensvreugde."
+      "intro": "Rennen, springen, stralen. Ik doe mijn best om hem bij te houden."
     },
     {
       "slug": "puppy",
       "menu": "Puppyshoot",
-      "titel": "Puppyshoot",
+      "titel": "Nu nog zo klein",
       "foto": "",
-      "tekst": "<p>Te grote pootjes, een zachte vacht en een nieuwsgierige blik. In een korte shoot van 30 minuten, met alle ruimte voor pauzes, leggen we deze bijzondere tijd vast.</p><p>Je ontvangt 8 zorgvuldig bewerkte foto's in een online galerij.</p>",
+      "tekst": "<p>Ruik je die puppygeur al? Die te grote pootjes, dat scheve oortje, dat plotselinge dutje midden in het spel: straks vertel je erover, en dan is het fijn dat je het ook kunt zien.</p><p>In 30 minuten, met alle pauzes die zo'n hummel wil, leg ik het voor je vast. Ik lever 8 bewerkte foto's om bij weg te smelten.</p>",
       "stock": "https://images.pexels.com/photos/7643256/pexels-photo-7643256.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "intro": "Die eerste maanden zijn zo voorbij."
+      "intro": "Knipper twee keer en hij past niet meer op schoot."
     },
     {
       "slug": "fotos",
       "menu": "Portfolio",
-      "titel": "Portfolio",
+      "titel": "Even gluren mag",
       "foto": "",
-      "tekst": "",
-      "intro": "Momenten die blijven."
+      "tekst": "<p>Bij welke blijf jij hangen? Onthoud hem en vertel het me, dan weet ik meteen wat jij mooi vindt.</p>",
+      "intro": "Kijk rustig rond en voel welke blik bij je blijft hangen."
     },
     {
       "slug": "contact",
       "menu": "Contact",
-      "titel": "Vertel me over je hond",
+      "titel": "Kom maar op met die verhalen!",
       "foto": "",
-      "tekst": "<p>Hoe heet je hond, wat maakt hem bijzonder en welke shoot spreekt je aan? Ik denk graag met je mee over de plek en het moment.</p><p>E-mail: info@studiokwispel.example<br>Telefoon: 06 00 00 00 00<br>Regio: Voorbeelddorp en omgeving</p>",
+      "tekst": "<p>Hoe heet hij? Wat is zijn gekste gewoonte? En waar zie jij die foto straks hangen? Stuur me een berichtje, gewoon zoals het in je opkomt. Je zit nergens aan vast en ik denk heel graag met je mee.</p><p>E-mail: info@studiokwispel.example<br>Telefoon: 06 00 00 00 00<br>Regio: Voorbeelddorp en omgeving</p>",
       "stock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "intro": "Een vraag of een idee? Je bericht is geheel vrijblijvend."
+      "intro": "Ik wil alles horen over je hond. Echt alles."
     },
     {
       "slug": "voorwaarden",
       "menu": "Voorwaarden",
       "titel": "Algemene voorwaarden",
       "foto": "",
-      "tekst": "<p>Voorbeeldtekst, controleer en pas aan vóór gebruik.</p><p>Annuleren: kosteloos tot 48 uur van tevoren. Bij slecht weer zoeken we samen een nieuwe datum.</p><p>Honden: houd je hond aangelijnd waar dat verplicht is. Jij blijft verantwoordelijk voor je hond tijdens de shoot.</p><p>Foto's: je mag ze privé gebruiken. Het auteursrecht blijft bij de fotograaf. Publicatie door de fotograaf gebeurt alleen met jouw toestemming.</p>",
+      "tekst": "<p>Voorbeeldtekst, controleer en pas aan vóór gebruik.</p><p>Annuleren: bij mij kan dat kosteloos tot 48 uur van tevoren. Is het slecht weer, dan zoek ik samen met jou een nieuwe datum.</p><p>Honden: houd je hond aangelijnd waar dat verplicht is. Jij blijft tijdens de shoot verantwoordelijk voor je hond.</p><p>Foto's: je mag ze privé gebruiken. Het auteursrecht blijft bij mij. Ik publiceer ze alleen met jouw toestemming.</p>",
       "intro": ""
     }
   ],
-  "huisregels": "<p>Neem de lievelingssnack of speeltje van je hond mee.<br>Laat je hond vooraf rustig uit.<br>Meld het als je hond snel gespannen is.<br>Borstel de vacht even voor de shoot.</p>",
+  "huisregels": "<p>Ik heb graag dat je zijn favoriete snack of speeltje meeneemt.<br>Laat hem vooraf even rustig uit, dan is de ergste post al gelezen.<br>Vindt hij nieuwe dingen spannend? Vertel het me, dan doe ik extra rustig aan.<br>Een snelle borstelbeurt en jullie zijn er klaar voor.</p>",
   "galerij": [
     {
       "foto": "",
@@ -113,27 +113,27 @@
   ],
   "email": "info@studiokwispel.example",
   "over": {
-    "kop": "Aangenaam, ik ben Sam",
-    "tekst": "<p>Fotograferen begint voor mij met kijken. Voordat de camera omhooggaat, mag je hond eerst snuffelen, wennen en mij leren kennen.</p><p>Geen haast en geen gedwongen poses. Juist in die ontspanning ontstaan de beelden waarop je hem echt herkent.</p>",
+    "kop": "Hoi, ik ben Sam (en ik praat ook tegen je hond)",
+    "tekst": "<p>Ik lig zo in het gras voor de juiste hoek en maak zonder schaamte piepgeluidjes. Alles voor dat ene kopje schuin.</p><p>Eerst mag je hond aan mij en mijn camera snuffelen. Ik kijk, luister en voel aan wat hij nodig heeft. En terwijl jij merkt dat het vanzelf gezellig wordt, ontstaan de mooiste beelden.</p>",
     "foto": "",
     "stock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
   "werkwijze": [
     {
-      "titel": "Kennismaking",
-      "tekst": "We bespreken je hond, je wensen en de mooiste plek."
+      "titel": "Eerst even kletsen",
+      "tekst": "Jij vertelt, ik luister. Zo zie ik je hond al voor me en kies ik met jou het fijnste plekje."
     },
     {
-      "titel": "De fotoshoot",
-      "tekst": "In alle rust, in het tempo van je hond, met ruimte om te spelen."
+      "titel": "Buiten spelen",
+      "tekst": "Ik volg zijn tempo. Jij mag lekker genieten en zien hoe hij opbloeit."
     },
     {
-      "titel": "Nabewerking",
-      "tekst": "Elk beeld werk ik met de hand af, met oog voor licht en kleur."
+      "titel": "Mijn toverhoekje",
+      "tekst": "Ik werk elk beeld met de hand af, tot het licht weer voelt zoals toen."
     },
     {
-      "titel": "Jouw galerij",
-      "tekst": "Je ontvangt de foto's online, klaar om te bewaren en af te drukken."
+      "titel": "Jouw kippenvelmoment",
+      "tekst": "Je opent je galerij, ziet die snoet en weet: ja, dat is hem."
     }
   ],
   "reviews": [
@@ -151,7 +151,7 @@
     }
   ],
   "slot": {
-    "kop": "Zullen we kennismaken?",
-    "tekst": "Vertel me over je hond. Samen maken we er iets moois van."
+    "kop": "Zie je het al voor je?",
+    "tekst": "Mooi, ik ook. Vertel me over je hond, dan maak ik die foto met je waar."
   }
 }

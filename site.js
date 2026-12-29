@@ -23,19 +23,19 @@ fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{
  const blok=(c,...k)=>{const s=voeg(el('section','sec '+c),...k);m.append(s);return s};
  const hero=el('header','hero'+(home?' home':''));
  if(bron(p))hero.style.backgroundImage=`url("${encodeURI(decodeURI(bron(p)))}")`;
- hero.append(voeg(el('div'),el('h1','',p.titel),p.intro&&el('p','',p.intro),home&&link('contact','Plan een fotoshoot','knop')));
+ hero.append(voeg(el('div'),el('h1','',p.titel),p.intro&&el('p','',p.intro),home&&link('contact','Ja, ik wil zo’n foto','knop')));
  m.replaceChildren(hero);
  if(p.tekst)blok('',voeg(el('div','smal'),opmaak(p.tekst),p.slug==='contact'&&C.email&&Object.assign(el('a','knop','Stuur een e-mail'),{href:'mailto:'+C.email})));
  if(home&&C.over)blok('steen',voeg(el('div','duo'),foto(C.over),voeg(el('div'),el('h2','',C.over.kop),opmaak(C.over.tekst))));
  if(home||p.slug==='shoots'){const r=el('div','rij');
   C.paginas.filter(q=>['portret','actie','puppy'].includes(q.slug)).forEach(q=>r.append(voeg(el('article'),foto(q),el('h3','',q.titel),el('p','',q.intro),link(q.slug,'Bekijk de '+q.titel.toLowerCase(),'tekstlink'))));
-  blok('',el('h2','','Kies jullie fotoshoot'),r)}
+  blok('',el('h2','','Welke past bij jullie?'),r)}
  if((home||p.slug==='shoots')&&C.werkwijze?.length){const r=el('div','rij');
   C.werkwijze.forEach(x=>r.append(voeg(el('div','stap'),el('h3','',x.titel),el('p','',x.tekst))));
-  blok('steen',el('h2','','Van kennismaking tot herinnering'),r)}
+  blok('steen',el('h2','','Van eerste snuffel tot kippenvel'),r)}
  if(home||p.slug==='fotos'){const g=el('div','g');(home?C.galerij.slice(0,6):C.galerij).forEach(x=>g.append(foto(x)));
-  blok('',home&&el('h2','','Uit het portfolio'),g,home&&voeg(el('div','midden'),link('fotos','Bekijk het hele portfolio','tekstlink')))}
+  blok('',home&&el('h2','','Kijk eens in die ogen'),g,home&&voeg(el('div','midden'),link('fotos','Bekijk het hele portfolio','tekstlink')))}
  if(home&&C.reviews?.length){const r=el('div','rij');C.reviews.forEach(x=>r.append(voeg(el('figure'),el('blockquote','',x.tekst),el('figcaption','',x.naam))));blok('steen',el('h2','','Ervaringen'),r)}
- if(['portret','actie','puppy','shoots'].includes(p.slug))blok('steen',voeg(el('div','smal'),el('h2','','Zo bereid je je voor'),opmaak(C.huisregels)));
- if(!['contact','voorwaarden'].includes(p.slug)&&C.slot)blok('donker',el('h2','',C.slot.kop),el('p','',C.slot.tekst),link('contact','Plan een fotoshoot','knop'));
+ if(['portret','actie','puppy','shoots'].includes(p.slug))blok('steen',voeg(el('div','smal'),el('h2','','Zo heb ik jullie het liefst'),opmaak(C.huisregels)));
+ if(!['contact','voorwaarden'].includes(p.slug)&&C.slot)blok('donker',el('h2','',C.slot.kop),el('p','',C.slot.tekst),link('contact','Ja, ik wil zo’n foto','knop'));
 });

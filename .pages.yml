@@ -21,6 +21,13 @@ content:
           - {name: stock, type: string, hidden: true}
           - {name: intro, label: Korte zin onder de kop, type: string}
           - {name: tekst, label: Tekst, type: rich-text, options: {format: html}}
+          - name: blokken
+            label: Extra tekstblokken
+            type: object
+            list: true
+            fields:
+              - {name: kop, label: Kop, type: string}
+              - {name: tekst, label: Tekst, type: text}
       - {name: huisregels, label: Huisregels, type: rich-text, options: {format: html}}
       - name: galerij
         label: Fotogalerij
@@ -58,3 +65,10 @@ content:
         fields:
           - {name: kop, label: Kop, type: string}
           - {name: tekst, label: Tekst, type: string}
+      - name: vragen
+        label: Veelgestelde vragen
+        type: object
+        list: true
+        fields:
+          - {name: vraag, label: Vraag, type: string}
+          - {name: antwoord, label: Antwoord, type: text}

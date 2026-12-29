@@ -48,3 +48,9 @@ FOTOSELECTIE: de beagle op de homepage is behouden. De andere publieke
 beeldvelden gebruiken een samenhangende selectie van warm natuurlijk licht,
 herfstbos, zachte achtergronden en donkere portretten. De teksten, logo
 en bestaande Pages CMS-configuratie zijn ongewijzigd.
+
+MENU-CORRECTIE: alle navigatielinks, inclusief Contact, hebben nu expliciet
+geen kader of knopstijl. Alleen de actieve link en hover/focus krijgen een
+onderstreping. Alle HTML-bestanden laden style-v5.css (nieuwe bestandsnaam),
+zodat oudere CSS uit de browsercache niet opnieuw wordt gebruikt. Upload
+alle HTML-bestanden en style-v5.css, style.css en site.js.

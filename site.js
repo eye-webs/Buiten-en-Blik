@@ -49,7 +49,7 @@ const h2=t=>el('h2','',t);
 const inner=(...children)=>voeg(el('div','container'),...children);
 const shootSlugs=['portret','actie','puppy'];
 
-fetch('content.json?v=4',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inhoud niet beschikbaar');return r.json()}).then(C=>{
+fetch('content.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inhoud niet beschikbaar');return r.json()}).then(C=>{
   const p=C.paginas.find(q=>q.slug===document.body.dataset.p)||C.paginas[0],home=p.slug==='home',gallery=C.galerij||[];
   const bySlug=s=>C.paginas.find(q=>q.slug===s);
   document.title=p.menu+' | '+C.naam+' — Hondenfotografie buiten';

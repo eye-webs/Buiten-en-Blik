@@ -251,3 +251,37 @@ footer{padding:38px 0 22px;background:#1f3027;color:#e5e0d4;font-size:14px}
   .hero-actie .hero-bg{object-position:center 43%}
   .hero-shoots .hero-bg{object-position:62% 50%}
 }
+
+
+/* Navigatie: alle links zijn gelijkwaardig, ook Contact.
+   Expliciete reset voorkomt overgebleven knopstijlen. */
+#menu > a,
+#menu > a:last-child,
+#menu > a[href="contact.html"] {
+  display:inline-block;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  background:transparent !important;
+  outline:none !important;
+  padding:9px 0 !important;
+  min-height:0;
+  color:inherit;
+}
+#menu > a::after {
+  border:0;
+  box-shadow:none;
+  background:var(--brons);
+}
+#menu > a:focus-visible::after {
+  transform:scaleX(1);
+  height:3px;
+  background:var(--ink);
+}
+@media(max-width:1080px){
+  #menu > a,
+  #menu > a:last-child,
+  #menu > a[href="contact.html"]{
+    padding:12px 0 !important;
+  }
+}

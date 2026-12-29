@@ -19,6 +19,7 @@ content:
           - {name: titel, label: Kop, type: string}
           - {name: foto, label: Eigen foto, type: image}
           - {name: stock, type: string, hidden: true}
+          - {name: intro, label: Korte zin onder de kop, type: string}
           - {name: tekst, label: Tekst, type: rich-text, options: {format: html}}
       - {name: huisregels, label: Huisregels, type: rich-text, options: {format: html}}
       - name: galerij
@@ -28,3 +29,32 @@ content:
         fields:
           - {name: foto, label: Eigen foto, type: image}
           - {name: stock, type: string, hidden: true}
+      - {name: email, label: E-mailadres voor de knop, type: string}
+      - name: over
+        label: Over mij (homepagina)
+        type: object
+        fields:
+          - {name: kop, label: Kop, type: string}
+          - {name: tekst, label: Tekst, type: rich-text, options: {format: html}}
+          - {name: foto, label: Eigen foto, type: image}
+          - {name: stock, type: string, hidden: true}
+      - name: werkwijze
+        label: Werkwijze (stappen)
+        type: object
+        list: true
+        fields:
+          - {name: titel, label: Stap, type: string}
+          - {name: tekst, label: Uitleg, type: text}
+      - name: reviews
+        label: Ervaringen van klanten
+        type: object
+        list: true
+        fields:
+          - {name: tekst, label: Ervaring, type: text}
+          - {name: naam, label: Naam, type: string}
+      - name: slot
+        label: Oproep onderaan
+        type: object
+        fields:
+          - {name: kop, label: Kop, type: string}
+          - {name: tekst, label: Tekst, type: string}

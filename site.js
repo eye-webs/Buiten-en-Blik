@@ -9,25 +9,33 @@ const opmaak=h=>{const d=el('div','tekst');
   if(u&&/^(https?:|mailto:|tel:|[a-z-]+\.html)/i.test(u))e.href=u;
   kopie(n,e);naar.append(e)});
  kopie(new DOMParser().parseFromString((h||'').replace(/\[groot\](.*?)\[\/groot\]/gi,'<big>$1</big>'),'text/html').body,d);return d};
-const foto=(u,c)=>{const e=el('img','f '+(c||''));e.alt='';e.referrerPolicy='no-referrer';if(u)e.src=u;return e};
+const bron=x=>x&&(x.foto||x.stock);
+const foto=x=>{const e=el('img','f');e.alt=x.alt||'';e.loading='lazy';e.referrerPolicy='no-referrer';if(bron(x))e.src=bron(x);return e};
 const link=(h,x,c)=>{const a=el('a',c,x);a.href=h==='home'?'index.html':h+'.html';return a};
+const voeg=(e,...k)=>{e.append(...k.filter(Boolean));return e};
 fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{
- function toon(){
-  const p=C.paginas.find(p=>p.slug===document.body.dataset.p)||C.paginas[0];
-  document.title=p.menu+' | '+C.naam;const logo=el('img');logo.src='logo.svg';logo.alt=C.naam;const thuis=link('home','');thuis.append(logo);naam.replaceChildren(thuis);
-  menu.replaceChildren(...C.paginas.filter(q=>q.slug!=='voorwaarden').map(q=>{const a=link(q.slug,q.menu);if(q===p)a.setAttribute('aria-current','page');return a}));
-  const kop=el('section','w r'),t=el('div');
-  t.append(el('h1','',p.titel),opmaak(p.tekst));
-  if(p.slug!=='contact')t.append(link('contact','Boek een shoot','knop'));
-  kop.append(t);if(p.foto||p.stock)kop.append(foto(p.foto||p.stock,p.slug==='home'?'boog':''));
-  m.replaceChildren(kop);
-  const blok=(titel,kind)=>{const s=el('section','w');if(titel)s.append(el('h2','',titel));s.append(kind);m.append(s)};
-  if(p.slug==='home'||p.slug==='shoots'){const r=el('div','r');
-   C.paginas.filter(q=>['portret','actie','puppy'].includes(q.slug)).forEach(q=>{const k=el('div','kaart');k.append(foto(q.foto||q.stock),el('h3','',q.titel),link(q.slug,'Lees meer','knop'));r.append(k)});
-   blok('Fotoshoots',r)}
-  if(p.slug==='home')blok('Goed om te weten',opmaak(C.huisregels));
-  if(p.slug==='fotos'){const g=el('div','g');C.galerij.forEach(x=>g.append(foto(x.foto||x.stock)));blok('',g)}
-  scrollTo(0,0);
- }
- toon();
+ const p=C.paginas.find(p=>p.slug===document.body.dataset.p)||C.paginas[0],home=p.slug==='home';
+ document.title=p.menu+' | '+C.naam;
+ const logo=el('img');logo.src='logo.svg';logo.alt=C.naam;const thuis=link('home','');thuis.append(logo);
+ document.getElementById('naam').replaceChildren(thuis);
+ document.getElementById('menu').replaceChildren(...C.paginas.filter(q=>q.slug!=='voorwaarden').map(q=>{const a=link(q.slug,q.menu);if(q===p)a.setAttribute('aria-current','page');return a}));
+ const m=document.getElementById('m');
+ const blok=(c,...k)=>{const s=voeg(el('section','sec '+c),...k);m.append(s);return s};
+ const hero=el('header','hero'+(home?' home':''));
+ if(bron(p))hero.style.backgroundImage=`url("${encodeURI(decodeURI(bron(p)))}")`;
+ hero.append(voeg(el('div'),el('h1','',p.titel),p.intro&&el('p','',p.intro),home&&link('contact','Plan een fotoshoot','knop')));
+ m.replaceChildren(hero);
+ if(p.tekst)blok('',voeg(el('div','smal'),opmaak(p.tekst),p.slug==='contact'&&C.email&&Object.assign(el('a','knop','Stuur een e-mail'),{href:'mailto:'+C.email})));
+ if(home&&C.over)blok('steen',voeg(el('div','duo'),foto(C.over),voeg(el('div'),el('h2','',C.over.kop),opmaak(C.over.tekst))));
+ if(home||p.slug==='shoots'){const r=el('div','rij');
+  C.paginas.filter(q=>['portret','actie','puppy'].includes(q.slug)).forEach(q=>r.append(voeg(el('article'),foto(q),el('h3','',q.titel),el('p','',q.intro),link(q.slug,'Bekijk de '+q.titel.toLowerCase(),'tekstlink'))));
+  blok('',el('h2','','Kies jullie fotoshoot'),r)}
+ if((home||p.slug==='shoots')&&C.werkwijze?.length){const r=el('div','rij');
+  C.werkwijze.forEach(x=>r.append(voeg(el('div','stap'),el('h3','',x.titel),el('p','',x.tekst))));
+  blok('steen',el('h2','','Van kennismaking tot herinnering'),r)}
+ if(home||p.slug==='fotos'){const g=el('div','g');(home?C.galerij.slice(0,6):C.galerij).forEach(x=>g.append(foto(x)));
+  blok('',home&&el('h2','','Uit het portfolio'),g,home&&voeg(el('div','midden'),link('fotos','Bekijk het hele portfolio','tekstlink')))}
+ if(home&&C.reviews?.length){const r=el('div','rij');C.reviews.forEach(x=>r.append(voeg(el('figure'),el('blockquote','',x.tekst),el('figcaption','',x.naam))));blok('steen',el('h2','','Ervaringen'),r)}
+ if(['portret','actie','puppy','shoots'].includes(p.slug))blok('steen',voeg(el('div','smal'),el('h2','','Zo bereid je je voor'),opmaak(C.huisregels)));
+ if(!['contact','voorwaarden'].includes(p.slug)&&C.slot)blok('donker',el('h2','',C.slot.kop),el('p','',C.slot.tekst),link('contact','Plan een fotoshoot','knop'));
 });

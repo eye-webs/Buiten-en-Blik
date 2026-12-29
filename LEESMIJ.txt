@@ -19,16 +19,14 @@ De logo's zijn schaalbare SVG-bestanden met tekst als vectorpaden:
  - logo-mark.svg: compact beeldmerk / favicon
 Bij een toekomstige naamswijziging moeten ook deze logo's worden aangepast.
 
-De stockfoto's gebruiken opnieuw de oorspronkelijke directe Pexels-links.
+De stockfoto's gebruiken directe Pexels-links.
 Als een link niet laadt, probeert de website automatisch de lokale kopie
 in images/voorbeeld. Eigen foto's uit Pages CMS hebben altijd voorrang. Een selectie van de natuurfoto's wordt getoond. De foto's zijn
 uitsluitend voorbeeldbeelden, niet werk van de fotograaf. Vervang ze door
 eigen foto's voordat de website voor een echt bedrijf wordt gebruikt.
-Bron: de oorspronkelijke Pexels-links in het aangeleverde content.json.
-Pexels-ID's (bestandsnamen): 32679473, 8081421, 40009093, 9863520,
-7643256, 30935680, 14058860, 37293674, 264005.
+Bronnen van de huidige selectie: zie FOTOBRONNEN.txt.
 
-De persoon 'Sam', het telefoonnummer, de voorbeeldregio, het .example-adres,
+Het telefoonnummer, de voorbeeldregio, het .example-adres,
 reviews en voorwaarden zijn nog voorbeeldgegevens. Controleer en vervang
 deze voor publicatie; er is geen live website gewijzigd of domein geregistreerd.
 De beschikbaarheid van de nieuwe handelsnaam en domeinnaam is niet onderzocht.
@@ -39,3 +37,14 @@ De licentieteksten zijn opgenomen in fonts/.
 FOTOLINKS HERSTELD: vervang bij een bestaande publicatie minimaal content.json,
 site.js en .pages.yml. Upload ook alle HTML-bestanden (nieuwe scriptversie)
 en behoud images/voorbeeld voor de lokale reservekopieën.
+
+HOMEPAGINA-UPDATE: de nieuwe voorbeeldfoto komt van Pexels:
+https://www.pexels.com/photo/portrait-of-a-beagle-16902718/
+De directe Pexels-link en een lokale JPEG-reservekopie zijn opgenomen.
+Upload alle bestanden, inclusief content.json, style.css, site.js en
+de HTML-bestanden met versienummer 4, om de oude cache te vermijden.
+
+FOTOSELECTIE: de beagle op de homepage is behouden. De andere publieke
+beeldvelden gebruiken een samenhangende selectie van warm natuurlijk licht,
+herfstbos, zachte achtergronden en donkere portretten. De teksten, logo
+en bestaande Pages CMS-configuratie zijn ongewijzigd.

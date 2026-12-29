@@ -49,7 +49,7 @@ const h2=t=>el('h2','',t);
 const inner=(...children)=>voeg(el('div','container'),...children);
 const shootSlugs=['portret','actie','puppy'];
 
-fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inhoud niet beschikbaar');return r.json()}).then(C=>{
+fetch('content.json?v=4',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inhoud niet beschikbaar');return r.json()}).then(C=>{
   const p=C.paginas.find(q=>q.slug===document.body.dataset.p)||C.paginas[0],home=p.slug==='home',gallery=C.galerij||[];
   const bySlug=s=>C.paginas.find(q=>q.slug===s);
   document.title=p.menu+' | '+C.naam+' — Hondenfotografie buiten';
@@ -59,7 +59,7 @@ fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inhoud n
   merk.append(logo);document.getElementById('naam').replaceChildren(merk);
   const menu=document.getElementById('menu'),toggle=document.getElementById('menu-toggle');
   menu.replaceChildren(...C.paginas.filter(q=>q.slug!=='voorwaarden').map(q=>{
-    const a=link(q.slug,q.menu,q.slug==='contact'?'menu-contact':'');if(q===p)a.setAttribute('aria-current','page');return a
+    const a=link(q.slug,q.menu);if(q===p)a.setAttribute('aria-current','page');return a
   }));
   function closeMenu(){toggle.setAttribute('aria-expanded','false');toggle.textContent='Menu';menu.classList.remove('open')}
   toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'Sluiten':'Menu';menu.classList.toggle('open',open)});

@@ -25,11 +25,11 @@ img{display:block;max-width:100%}
 .logo{width:clamp(190px,19vw,252px);height:auto}
 #menu{display:flex;align-items:center;justify-content:flex-end;gap:clamp(14px,1.8vw,28px);font-size:15px;line-height:1.35}
 #menu a{position:relative;white-space:nowrap;padding:9px 0}
-#menu a:not(.menu-contact)::after{content:"";position:absolute;bottom:2px;left:0;right:0;height:1px;transform:scaleX(0);background:var(--brons);transition:transform .2s}
+#menu a::after{content:"";position:absolute;bottom:2px;left:0;right:0;height:1px;transform:scaleX(0);background:var(--brons);transition:transform .2s}
 #menu a:hover::after,#menu a[aria-current]::after{transform:scaleX(1)}
 #menu a[aria-current]{color:var(--ink)}
-#menu .menu-contact{border:1px solid var(--ink);color:var(--ink);padding:10px 19px}
-#menu .menu-contact:hover,#menu .menu-contact[aria-current]{background:var(--ink);color:var(--ivoor)}
+
+
 #menu-toggle{display:none;background:none;border:1px solid var(--ink);color:var(--ink);padding:8px 15px;cursor:pointer}
 .container{max-width:calc(var(--max) + var(--pad)*2);margin-inline:auto;padding-inline:var(--pad)}
 .sec{padding:clamp(54px,7vw,100px) 0}
@@ -58,7 +58,7 @@ img{display:block;max-width:100%}
 .hero-home{background:var(--warm);display:grid;grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr);min-height:clamp(520px,67vw,730px)}
 .hero-home .hero-copy{align-self:center;padding:clamp(45px,6.2vw,95px) clamp(30px,5vw,78px)}
 .hero-home .hero-media{min-height:100%}
-.hero-home .hero-photo{position:absolute;inset:0;object-position:68% 50%}
+.hero-home .hero-photo{position:absolute;inset:0;object-position:39% 50%}
 .hero-home h1{max-width:12ch;font-size:clamp(56px,6.2vw,90px)}
 .hero-home .hero-intro{max-width:28ch}
 .hero-shoots,.hero-actie{isolation:isolate;min-height:clamp(390px,44vw,570px);display:flex;align-items:center;background:var(--donker);color:var(--ivoor)}
@@ -176,8 +176,8 @@ footer{padding:38px 0 22px;background:#1f3027;color:#e5e0d4;font-size:14px}
   #menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--ivoor);padding:20px var(--pad) 25px;border-bottom:1px solid var(--lijn);flex-direction:column;align-items:stretch;gap:5px;box-shadow:0 12px 20px #0001}
   #menu.open{display:flex}
   #menu a{padding:12px 0}
-  #menu .menu-contact{padding:12px 16px;align-self:start}
-  #menu a:not(.menu-contact)::after{right:auto;width:42px}
+
+  #menu a::after{right:auto;width:42px}
 }
 @media (max-width:900px){
   .stappen{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -234,3 +234,20 @@ footer{padding:38px 0 22px;background:#1f3027;color:#e5e0d4;font-size:14px}
 }
 @media(max-width:350px){.hero-home h1{font-size:48px}.stappen,.stappen[data-count]{grid-template-columns:1fr}.logo{width:160px}.portfolio-preview{grid-template-rows:200px 125px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Beelduitsneden van de nieuwe, warme Pexels-selectie. */
+@media(min-width:651px){
+  .hero-actie .hero-bg,.hero-shoots .hero-bg{left:auto;width:76%;object-position:center 45%}
+  .hero-actie:after,.hero-shoots:after{background:linear-gradient(90deg,#17221a 0%,rgba(23,34,26,.93) 25%,rgba(23,34,26,.55) 44%,rgba(23,34,26,.03) 80%)}
+}
+.hero-puppy .hero-photo{object-position:center 71%}
+.shoot-card:last-child .f{object-position:center 70%}
+.portfolio-preview .tile-0 img{object-position:42% center}
+.portfolio-grid .tile-3 img{object-position:center 45%}
+.portfolio-grid .tile-5 img{object-position:center 68%}
+.over-image .f{object-position:center 61%}
+.action-story .panorama{object-position:center 43%;aspect-ratio:16/8}
+@media(max-width:650px){
+  .hero-actie .hero-bg{object-position:center 43%}
+  .hero-shoots .hero-bg{object-position:62% 50%}
+}

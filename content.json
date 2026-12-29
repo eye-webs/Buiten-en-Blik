@@ -7,7 +7,7 @@
       "titel": "Jouw hond.\nZoals hij écht is.",
       "foto": "",
       "tekst": "<h2>De mooiste herinneringen beginnen buiten</h2><p>Die vertrouwde blik, de vrolijke chaos en de kleine dingen die je hond zo bijzonder maken. Ik leg ze vast op een manier die bij hem past.</p><p>Geen stijve poses, maar een ontspannen moment samen. Met beelden die je ook jaren later nog laten glimlachen.</p>",
-      "stock": "images/voorbeeld/30935680.jpg",
+      "stock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "intro": "Van een stille blik tot oren in de wind. Karaktervolle hondenfoto’s, midden in de natuur.",
       "blokken": [
         {
@@ -19,7 +19,8 @@
           "tekst": "Een foto die niet alleen mooi is om naar te kijken, maar je terugbrengt naar hoe het voelde om samen buiten te zijn."
         }
       ],
-      "alt": "Bruine hond kijkt opzij in een groene buitenomgeving"
+      "alt": "Bruine hond kijkt opzij in een groene buitenomgeving",
+      "stocklocal": "images/voorbeeld/30935680.jpg"
     },
     {
       "slug": "shoots",
@@ -27,7 +28,7 @@
       "titel": "Welke fotoshoot past bij jullie?",
       "foto": "",
       "tekst": "<p>Iedere hond is anders. Misschien zie je hem al voor je in zacht avondlicht, of met vier poten los van de grond. Kies wat bij jullie past; weet je het nog niet, dan denk ik graag met je mee.</p>",
-      "stock": "images/voorbeeld/9863520.jpg",
+      "stock": "https://images.pexels.com/photos/9863520/pexels-photo-9863520.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "intro": "Een rustig portret, een vrolijk avontuur of die eerste bijzondere maanden samen.",
       "blokken": [
         {
@@ -39,7 +40,8 @@
           "tekst": "Jouw hand op zijn kop, samen door het gras, die blik omhoog naar jou. Wil je erbij, zeg het me gerust. Vaak zijn dat de beelden waar je het langst naar kijkt."
         }
       ],
-      "alt": "Rennend hondje langs het water"
+      "alt": "Rennend hondje langs het water",
+      "stocklocal": "images/voorbeeld/9863520.jpg"
     },
     {
       "slug": "portret",
@@ -47,7 +49,7 @@
       "titel": "Die blik. Precies die.",
       "foto": "",
       "tekst": "<p>Ken je dat moment waarop hij je aankijkt en alles even stil is? Daar ga ik voor. In ongeveer 45 minuten zoek ik met jullie een heerlijk plekje buiten. Je hoort de blaadjes ritselen, hij snuffelt, jij ontspant, en ondertussen klik ik.</p><p>Poseren hoeft hij niet te kunnen, dat regel ik met geduld, gekke geluidjes en iets lekkers. Daarna geniet je van 10 bewerkte foto's in je eigen online galerij.</p>",
-      "stock": "images/voorbeeld/40009093.jpg",
+      "stock": "https://images.pexels.com/photos/40009093/pexels-photo-40009093.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "intro": "Even rust, mooi natuurlijk licht en alle aandacht voor zijn karakter.",
       "blokken": [
         {
@@ -61,8 +63,10 @@
       ],
       "alt": "Golden retriever in het bos",
       "detailfoto": "",
-      "detailstock": "images/voorbeeld/30935680.jpg",
-      "detailalt": "Bruine hond tussen het groen"
+      "detailstock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "detailalt": "Bruine hond tussen het groen",
+      "stocklocal": "images/voorbeeld/40009093.jpg",
+      "detailstocklocal": "images/voorbeeld/30935680.jpg"
     },
     {
       "slug": "actie",
@@ -70,7 +74,7 @@
       "titel": "Oren in de wind!",
       "foto": "",
       "tekst": "<p>Hoor je die poten al over het gras roffelen? Tong uit zijn bek, oren alle kanten op, puur geluk. In ongeveer 60 minuten gooi je, roep je en lach je, en ik vang precies die vliegende momenten.</p><p>Stilzitten? Niet nodig. Je krijgt 15 bewerkte foto's waarbij je de modder bijna weer ruikt.</p>",
-      "stock": "images/voorbeeld/8081421.jpg",
+      "stock": "https://images.pexels.com/photos/8081421/pexels-photo-8081421.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "intro": "Rennen, springen en plezier maken. Ik vang de beweging én het karakter.",
       "blokken": [
         {
@@ -84,8 +88,10 @@
       ],
       "alt": "Krullenhond in volle vaart op een grasveld",
       "detailfoto": "",
-      "detailstock": "images/voorbeeld/9863520.jpg",
-      "detailalt": "Rennend hondje aan de waterkant"
+      "detailstock": "https://images.pexels.com/photos/9863520/pexels-photo-9863520.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "detailalt": "Rennend hondje aan de waterkant",
+      "stocklocal": "images/voorbeeld/8081421.jpg",
+      "detailstocklocal": "images/voorbeeld/9863520.jpg"
     },
     {
       "slug": "puppy",
@@ -93,7 +99,7 @@
       "titel": "Nu nog zo klein",
       "foto": "",
       "tekst": "<p>Ruik je die puppygeur al? Die te grote pootjes, dat scheve oortje, dat plotselinge dutje midden in het spel: straks vertel je erover, en dan is het fijn dat je het ook kunt zien.</p><p>In 30 minuten, met alle pauzes die zo'n hummel wil, leg ik het voor je vast. Ik lever 8 bewerkte foto's om bij weg te smelten.</p>",
-      "stock": "images/voorbeeld/7643256.jpg",
+      "stock": "https://images.pexels.com/photos/7643256/pexels-photo-7643256.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "intro": "Die kleine pootjes, nieuwsgierige blik en alle eerste avonturen.",
       "blokken": [
         {
@@ -107,8 +113,10 @@
       ],
       "alt": "Puppy met een blauwe halsband op een groen veld",
       "detailfoto": "",
-      "detailstock": "images/voorbeeld/7643256.jpg",
-      "detailalt": "Puppy op een groen veld"
+      "detailstock": "https://images.pexels.com/photos/7643256/pexels-photo-7643256.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "detailalt": "Puppy op een groen veld",
+      "stocklocal": "images/voorbeeld/7643256.jpg",
+      "detailstocklocal": "images/voorbeeld/7643256.jpg"
     },
     {
       "slug": "fotos",
@@ -123,8 +131,9 @@
           "tekst": "Let niet op wat hoort, let op wat je raakt. Gaat je mondhoek omhoog bij een vliegend oor, of word je zacht van een stille blik? Dat zegt mij precies welke kant we op gaan."
         }
       ],
-      "stock": "images/voorbeeld/9863520.jpg",
-      "alt": "Hondje rent langs het water"
+      "stock": "https://images.pexels.com/photos/9863520/pexels-photo-9863520.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Hondje rent langs het water",
+      "stocklocal": "images/voorbeeld/9863520.jpg"
     },
     {
       "slug": "contact",
@@ -132,7 +141,7 @@
       "titel": "Vertel me over je hond",
       "foto": "",
       "tekst": "<p>Hoe heet je hond, waar wordt hij blij van en wat zou je graag willen vastleggen? Stuur me gerust een berichtje. Ik denk graag met je mee.</p><p><strong>E-mail</strong><br>info@buitenenblik.example<br><strong>Telefoon</strong><br>06 00 00 00 00<br><strong>Regio</strong><br>Voorbeelddorp en omgeving</p>",
-      "stock": "images/voorbeeld/30935680.jpg",
+      "stock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=1600",
       "intro": "Een fotoshoot in gedachten, of eerst even kennismaken?",
       "blokken": [
         {
@@ -140,7 +149,8 @@
           "tekst": "Ik lees je verhaal en kom bij je terug met ideeën voor een plek en een moment. Past het, dan prikken we een datum. Past het niet, ook goed."
         }
       ],
-      "alt": "Bruine hond in een natuurlijke omgeving"
+      "alt": "Bruine hond in een natuurlijke omgeving",
+      "stocklocal": "images/voorbeeld/30935680.jpg"
     },
     {
       "slug": "voorwaarden",
@@ -156,38 +166,45 @@
   "galerij": [
     {
       "foto": "",
-      "stock": "images/voorbeeld/30935680.jpg",
-      "alt": "Bruine hond tussen het groen"
+      "stock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Bruine hond tussen het groen",
+      "stocklocal": "images/voorbeeld/30935680.jpg"
     },
     {
       "foto": "",
-      "stock": "images/voorbeeld/40009093.jpg",
-      "alt": "Golden retriever in natuurlijk licht"
+      "stock": "https://images.pexels.com/photos/40009093/pexels-photo-40009093.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Golden retriever in natuurlijk licht",
+      "stocklocal": "images/voorbeeld/40009093.jpg"
     },
     {
       "foto": "",
-      "stock": "images/voorbeeld/8081421.jpg",
-      "alt": "Rennende hond op een grasveld"
+      "stock": "https://images.pexels.com/photos/8081421/pexels-photo-8081421.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Rennende hond op een grasveld",
+      "stocklocal": "images/voorbeeld/8081421.jpg"
     },
     {
       "foto": "",
-      "stock": "images/voorbeeld/7643256.jpg",
-      "alt": "Puppy op een groen veld"
+      "stock": "https://images.pexels.com/photos/7643256/pexels-photo-7643256.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Puppy op een groen veld",
+      "stocklocal": "images/voorbeeld/7643256.jpg"
     },
     {
       "foto": "",
-      "stock": "images/voorbeeld/9863520.jpg",
-      "alt": "Rennend hondje aan de waterkant"
+      "stock": "https://images.pexels.com/photos/9863520/pexels-photo-9863520.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Rennend hondje aan de waterkant",
+      "stocklocal": "images/voorbeeld/9863520.jpg"
     },
     {
       "foto": "",
-      "stock": "images/voorbeeld/264005.jpg",
-      "alt": "Speelse zwarte hond op een grasveld"
+      "stock": "https://images.pexels.com/photos/264005/pexels-photo-264005.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Speelse zwarte hond op een grasveld",
+      "stocklocal": "images/voorbeeld/264005.jpg"
     },
     {
       "foto": "",
-      "stock": "images/voorbeeld/14058860.jpg",
-      "alt": "Hond in het gras met een begeleider"
+      "stock": "https://images.pexels.com/photos/14058860/pexels-photo-14058860.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Hond in het gras met een begeleider",
+      "stocklocal": "images/voorbeeld/14058860.jpg"
     }
   ],
   "email": "info@buitenenblik.example",
@@ -195,8 +212,9 @@
     "kop": "Achter de camera",
     "tekst": "<p>Hoi, ik ben Sam. Ik lig met plezier in het gras voor de juiste hoek en ben niet bang om een gek geluidje te maken voor dat ene nieuwsgierige koppie.</p><p>Je hond mag eerst rustig wennen. Ik kijk, luister en stem de fotoshoot af op wat hij nodig heeft. Juist op die ontspannen momenten ontstaan de mooiste beelden.</p>",
     "foto": "",
-    "stock": "images/voorbeeld/264005.jpg",
-    "alt": "Een hond speelt buiten met een begeleider"
+    "stock": "https://images.pexels.com/photos/264005/pexels-photo-264005.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "alt": "Een hond speelt buiten met een begeleider",
+    "stocklocal": "images/voorbeeld/264005.jpg"
   },
   "werkwijze": [
     {

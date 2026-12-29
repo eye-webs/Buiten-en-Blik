@@ -14,12 +14,34 @@ const opmaak=html=>{
   });
   kopie(new DOMParser().parseFromString((html||'').replace(/\[groot\](.*?)\[\/groot\]/gi,'<big>$1</big>'),'text/html').body,d);return d
 };
-const bron=x=>x&&(x.foto||x.stock);
+// A Pages CMS path may start with /images/. Resolve it relative to this site,
+ // so it also works on GitHub Pages when the site lives in a repository subfolder.
+const normFoto=s=>{
+  if(typeof s!=='string')return '';
+  s=s.trim().replace(/\\/g,'/');
+  if(/^\/images\//i.test(s))return s.slice(1);
+  return s;
+};
+// Original stock links are the primary fallback. The bundled copy is the
+// second fallback, keeping the site usable if a stock host is unavailable.
+const bronnen=x=>[...new Set([x?.foto,x?.stock,x?.stocklocal].map(normFoto).filter(Boolean))];
+const bron=x=>bronnen(x)[0];
+const laadFoto=(e,x)=>{
+  const candidates=bronnen(x);
+  let i=0;
+  e.onerror=()=>{
+    if(++i<candidates.length){e.src=candidates[i];}
+    else{e.onerror=null;e.classList.add('foto-ontbreekt');}
+  };
+  e.classList.remove('foto-ontbreekt');
+  if(candidates.length)e.src=candidates[0];
+  else e.removeAttribute('src');
+};
 const foto=(x,cls='',eager=false)=>{
   if(!bron(x))return null;
-  const e=el('img','f '+cls);e.alt=x.alt||'';e.loading=eager?'eager':'lazy';e.decoding='async';e.referrerPolicy='no-referrer';e.src=bron(x);
+  const e=el('img','f '+cls);e.alt=x.alt||'';e.loading=eager?'eager':'lazy';e.decoding='async';e.referrerPolicy='no-referrer';
   if(eager)e.fetchPriority='high';
-  return e
+  laadFoto(e,x);return e
 };
 const link=(slug,txt,cls='')=>{const a=el('a',cls,txt);a.href=slug==='home'?'index.html':slug+'.html';return a};
 const emailLink=(email,txt='Stuur een e-mail')=>{const a=el('a','knop',txt);a.href='mailto:'+email;return a};
@@ -92,12 +114,12 @@ fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inhoud n
   };
   const lightbox=el('dialog','lightbox');
   lightbox.setAttribute('aria-label','Vergrote foto');
-  const show=el('img','lightbox-image');
+  const show=el('img','lightbox-image');show.referrerPolicy='no-referrer';
   const close=el('button','lightbox-close','Sluiten ×');close.type='button';
   close.addEventListener('click',()=>lightbox.close());
   lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close()});
   lightbox.append(close,show);document.body.append(lightbox);
-  function openPhoto(x){show.src=bron(x);show.alt=x.alt||'Foto uit het portfolio';if(!lightbox.open)lightbox.showModal()}
+  function openPhoto(x){show.alt=x.alt||'Foto uit het portfolio';laadFoto(show,x);if(!lightbox.open)lightbox.showModal()}
   const tile=(x,cls='')=>{
     const b=el('button','gallery-tile '+cls);b.type='button';b.setAttribute('aria-label','Bekijk '+(x.alt||'foto')+' groter');b.append(foto(x));b.addEventListener('click',()=>openPhoto(x));return b
   };
@@ -146,13 +168,13 @@ fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inhoud n
       prep();faq();break;
     case 'portret':
       if(p.tekst){
-        const detail={foto:p.detailfoto,stock:p.detailstock,alt:p.detailalt};
+        const detail={foto:p.detailfoto,stock:p.detailstock,stocklocal:p.detailstocklocal,alt:p.detailalt};
         blok('editorial',inner(voeg(el('div','editorial-grid'),voeg(el('div','editorial-image'),foto(detail)),voeg(el('div','editorial-copy'),h2('Alle aandacht voor jouw hond'),textBlock()))));
       }
       extra('steen');prep();faq();break;
     case 'actie':
       if(p.tekst){
-        const detail={foto:p.detailfoto,stock:p.detailstock,alt:p.detailalt};
+        const detail={foto:p.detailfoto,stock:p.detailstock,stocklocal:p.detailstocklocal,alt:p.detailalt};
         blok('action-story',inner(voeg(el('div','smal'),h2('Plezier staat voorop'),textBlock()),foto(detail,'panorama')));
       }
       extra('steen');prep();faq();break;

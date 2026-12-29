@@ -19,9 +19,9 @@ De logo's zijn schaalbare SVG-bestanden met tekst als vectorpaden:
  - logo-mark.svg: compact beeldmerk / favicon
 Bij een toekomstige naamswijziging moeten ook deze logo's worden aangepast.
 
-De negen stockfoto's uit de aangeleverde voorbeeldwebsite zijn lokaal in
-images/voorbeeld opgeslagen om de site ook zonder externe fotolinks te laten
-werken. Een selectie van de natuurfoto's wordt getoond. De foto's zijn
+De stockfoto's gebruiken opnieuw de oorspronkelijke directe Pexels-links.
+Als een link niet laadt, probeert de website automatisch de lokale kopie
+in images/voorbeeld. Eigen foto's uit Pages CMS hebben altijd voorrang. Een selectie van de natuurfoto's wordt getoond. De foto's zijn
 uitsluitend voorbeeldbeelden, niet werk van de fotograaf. Vervang ze door
 eigen foto's voordat de website voor een echt bedrijf wordt gebruikt.
 Bron: de oorspronkelijke Pexels-links in het aangeleverde content.json.
@@ -35,3 +35,7 @@ De beschikbaarheid van de nieuwe handelsnaam en domeinnaam is niet onderzocht.
 
 Lettertypen: Cormorant Garamond en Jost (SIL Open Font License).
 De licentieteksten zijn opgenomen in fonts/.
+
+FOTOLINKS HERSTELD: vervang bij een bestaande publicatie minimaal content.json,
+site.js en .pages.yml. Upload ook alle HTML-bestanden (nieuwe scriptversie)
+en behoud images/voorbeeld voor de lokale reservekopieën.

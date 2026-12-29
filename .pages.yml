@@ -1,0 +1,30 @@
+media:
+  input: images
+  output: images
+content:
+  - name: inhoud
+    label: Teksten en foto's
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - {name: naam, label: Naam van de salon, type: string}
+      - name: paginas
+        label: Pagina's
+        type: object
+        list: true
+        fields:
+          - {name: slug, type: string, hidden: true}
+          - {name: menu, label: Naam in menu, type: string}
+          - {name: titel, label: Kop, type: string}
+          - {name: foto, label: Eigen foto, type: image}
+          - {name: stock, type: string, hidden: true}
+          - {name: tekst, label: Tekst, type: rich-text, options: {format: html}}
+      - {name: huisregels, label: Huisregels, type: rich-text, options: {format: html}}
+      - name: galerij
+        label: Fotogalerij
+        type: object
+        list: true
+        fields:
+          - {name: foto, label: Eigen foto, type: image}
+          - {name: stock, type: string, hidden: true}

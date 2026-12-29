@@ -1,0 +1,106 @@
+{
+  "naam": "Studio Kwispel",
+  "paginas": [
+    {
+      "slug": "home",
+      "menu": "Home",
+      "titel": "Jouw hond, zoals hij echt is",
+      "foto": "",
+      "tekst": "<p>Welkom bij [groot]Studio Kwispel[/groot], hondenfotografie in de buitenlucht. Geen strakke poses, wel alle tijd en aandacht, zodat je hond zichzelf kan zijn.</p><p>Ik ben Sam en ik leg vast wat jouw hond zo bijzonder maakt.</p>",
+      "stock": "https://images.pexels.com/photos/32679473/pexels-photo-32679473.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "slug": "shoots",
+      "menu": "Fotoshoots",
+      "titel": "Fotoshoots",
+      "foto": "",
+      "tekst": "<p>Elke hond is anders. Kies de shoot die bij jullie past.</p>",
+      "stock": "https://images.pexels.com/photos/8081421/pexels-photo-8081421.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "slug": "portret",
+      "menu": "Portretshoot",
+      "titel": "Portretshoot",
+      "foto": "",
+      "tekst": "<p>Een rustige shoot van ongeveer 45 minuten op een mooie plek buiten. Je ontvangt 10 bewerkte foto's in een online galerij.</p><p><strong>Prijs:</strong> € 145</p>",
+      "stock": "https://images.pexels.com/photos/40009093/pexels-photo-40009093.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "slug": "actie",
+      "menu": "Actieshoot",
+      "titel": "Actieshoot",
+      "foto": "",
+      "tekst": "<p>Rennen, springen en spelen: voor honden met energie. Ongeveer 60 minuten, met 15 bewerkte foto's.</p><p><strong>Prijs:</strong> € 175</p>",
+      "stock": "https://images.pexels.com/photos/9863520/pexels-photo-9863520.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "slug": "puppy",
+      "menu": "Puppyshoot",
+      "titel": "Puppyshoot",
+      "foto": "",
+      "tekst": "<p>Puppy's groeien snel. In een korte shoot van 30 minuten, met pauzes, leg ik deze periode vast. Je ontvangt 8 bewerkte foto's.</p><p><strong>Prijs:</strong> € 95</p>",
+      "stock": "https://images.pexels.com/photos/7643256/pexels-photo-7643256.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "slug": "fotos",
+      "menu": "Portfolio",
+      "titel": "Portfolio",
+      "foto": "",
+      "tekst": "<p>Een greep uit het werk.</p>"
+    },
+    {
+      "slug": "contact",
+      "menu": "Contact",
+      "titel": "Contact",
+      "foto": "",
+      "tekst": "<p>Vertel me over je hond en welke shoot je leuk lijkt.</p><p>E-mail: info@studiokwispel.example<br>Telefoon: 06 00 00 00 00<br>Regio: Voorbeelddorp en omgeving</p>",
+      "stock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "slug": "voorwaarden",
+      "menu": "Voorwaarden",
+      "titel": "Algemene voorwaarden",
+      "foto": "",
+      "tekst": "<p>Voorbeeldtekst, controleer en pas aan vóór gebruik.</p><p>Annuleren: kosteloos tot 48 uur van tevoren. Bij slecht weer zoeken we samen een nieuwe datum.</p><p>Honden: houd je hond aangelijnd waar dat verplicht is. Jij blijft verantwoordelijk voor je hond tijdens de shoot.</p><p>Foto's: je mag ze privé gebruiken. Het auteursrecht blijft bij de fotograaf. Publicatie door de fotograaf gebeurt alleen met jouw toestemming.</p>"
+    }
+  ],
+  "huisregels": "<p>Neem de lievelingssnack of speeltje van je hond mee.<br>Laat je hond vooraf rustig uit.<br>Meld het als je hond snel gespannen is.<br>Borstel de vacht even voor de shoot.</p>",
+  "galerij": [
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/32679473/pexels-photo-32679473.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/14058860/pexels-photo-14058860.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/37293674/pexels-photo-37293674.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/264005/pexels-photo-264005.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/9863520/pexels-photo-9863520.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/30935680/pexels-photo-30935680.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/8081421/pexels-photo-8081421.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/40009093/pexels-photo-40009093.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "foto": "",
+      "stock": "https://images.pexels.com/photos/7643256/pexels-photo-7643256.jpeg?auto=compress&cs=tinysrgb&w=900"
+    }
+  ]
+}

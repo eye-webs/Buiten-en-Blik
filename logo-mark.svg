@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 96" role="img" aria-label="Buiten &amp; Blik"><g fill="none" stroke="#293a31" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M12 67 A40 40 0 1 1 89 60" stroke="#ad8152" stroke-width="1.8"/>
+ <path d="M24 78 C27 65 34 58 36 49 C30 42 27 31 30 18 C39 20 46 26 49 32 C60 30 66 35 69 43 L83 47 C85 48 85 51 82 53 L74 57 C73 64 66 67 57 65 C52 70 50 76 51 82"/>
+ <path d="M49 32 C47 43 41 50 36 49 M72 56 C76 57 79 56 81 53"/>
+ <path d="M14 82 Q28 75 40 81 T66 82 Q79 77 88 80" stroke="#ad8152" stroke-width="1.8"/>
+ </g><circle cx="64" cy="43" r="2.1" fill="#293a31"/><path d="M79 47 Q85 48 82 51 L78 50Z" fill="#293a31"/></svg>

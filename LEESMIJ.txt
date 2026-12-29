@@ -1,0 +1,37 @@
+BUITEN & BLIK – voorbeeldwebsite
+
+Deze map is een complete statische website. Alle 8 oorspronkelijke pagina's
+en URL's zijn behouden. Upload de INHOUD van deze map naar de root van je
+GitHub-repository of andere statische hosting, inclusief .pages.yml, content.json,
+fonts, images, style.css, site.js en de drie logo-bestanden.
+
+Lokaal bekijken: start in deze map een webserver, bijvoorbeeld:
+  python -m http.server 8000
+Open daarna http://localhost:8000. Dubbelklikken op index.html is niet
+voldoende: de browser moet content.json via HTTP kunnen laden.
+
+De teksten, de voorbeeldfoto's, galerij, werkwijze en FAQ's blijven in
+content.json staan en zijn ook via de bestaande Pages CMS-configuratie te
+bewerken. De velden 'foto' en 'detailfoto' hebben voorrang boven de stockfallback.
+De logo's zijn schaalbare SVG-bestanden met tekst als vectorpaden:
+ - logo.svg: donker logo voor een lichte achtergrond
+ - logo-licht.svg: licht logo voor de voettekst / donkere achtergrond
+ - logo-mark.svg: compact beeldmerk / favicon
+Bij een toekomstige naamswijziging moeten ook deze logo's worden aangepast.
+
+De negen stockfoto's uit de aangeleverde voorbeeldwebsite zijn lokaal in
+images/voorbeeld opgeslagen om de site ook zonder externe fotolinks te laten
+werken. Een selectie van de natuurfoto's wordt getoond. De foto's zijn
+uitsluitend voorbeeldbeelden, niet werk van de fotograaf. Vervang ze door
+eigen foto's voordat de website voor een echt bedrijf wordt gebruikt.
+Bron: de oorspronkelijke Pexels-links in het aangeleverde content.json.
+Pexels-ID's (bestandsnamen): 32679473, 8081421, 40009093, 9863520,
+7643256, 30935680, 14058860, 37293674, 264005.
+
+De persoon 'Sam', het telefoonnummer, de voorbeeldregio, het .example-adres,
+reviews en voorwaarden zijn nog voorbeeldgegevens. Controleer en vervang
+deze voor publicatie; er is geen live website gewijzigd of domein geregistreerd.
+De beschikbaarheid van de nieuwe handelsnaam en domeinnaam is niet onderzocht.
+
+Lettertypen: Cormorant Garamond en Jost (SIL Open Font License).
+De licentieteksten zijn opgenomen in fonts/.

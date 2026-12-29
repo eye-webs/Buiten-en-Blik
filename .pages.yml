@@ -8,7 +8,8 @@ content:
     path: content.json
     format: json
     fields:
-      - {name: naam, label: Naam van de salon, type: string}
+      - {name: naam, label: Naam van de fotograaf / website, type: string}
+      - {name: merkregel, label: Merkregel, type: string}
       - name: paginas
         label: Pagina's
         type: object
@@ -19,6 +20,10 @@ content:
           - {name: titel, label: Kop, type: string}
           - {name: foto, label: Eigen foto, type: image}
           - {name: stock, type: string, hidden: true}
+          - {name: alt, label: Beschrijving van de hoofdfoto, type: string}
+          - {name: detailfoto, label: Extra foto (portret / actie), type: image}
+          - {name: detailstock, type: string, hidden: true}
+          - {name: detailalt, label: Beschrijving extra foto, type: string}
           - {name: intro, label: Korte zin onder de kop, type: string}
           - {name: tekst, label: Tekst, type: rich-text, options: {format: html}}
           - name: blokken
@@ -36,6 +41,7 @@ content:
         fields:
           - {name: foto, label: Eigen foto, type: image}
           - {name: stock, type: string, hidden: true}
+          - {name: alt, label: Fotobeschrijving, type: string}
       - {name: email, label: E-mailadres voor de knop, type: string}
       - name: over
         label: Over mij (homepagina)
@@ -45,6 +51,8 @@ content:
           - {name: tekst, label: Tekst, type: rich-text, options: {format: html}}
           - {name: foto, label: Eigen foto, type: image}
           - {name: stock, type: string, hidden: true}
+          - {name: alt, label: Fotobeschrijving, type: string}
+      - {name: werkwijzeKop, label: Kop werkwijze, type: string}
       - name: werkwijze
         label: Werkwijze (stappen)
         type: object

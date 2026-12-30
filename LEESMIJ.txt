@@ -54,3 +54,7 @@ geen kader of knopstijl. Alleen de actieve link en hover/focus krijgen een
 onderstreping. Alle HTML-bestanden laden style-v5.css (nieuwe bestandsnaam),
 zodat oudere CSS uit de browsercache niet opnieuw wordt gebruikt. Upload
 alle HTML-bestanden en style-v5.css, style.css en site.js.
+
+
+VERSIE 6: nieuwe openingspagina en teksten, voorbeeldprijzen en voorbeeld-KvK.
+Upload alle bestanden, inclusief style-v6.css en .pages.yml.

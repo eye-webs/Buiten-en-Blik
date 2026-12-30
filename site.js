@@ -49,7 +49,7 @@ const h2=t=>el('h2','',t);
 const inner=(...children)=>voeg(el('div','container'),...children);
 const shootSlugs=['portret','actie','puppy'];
 
-fetch('content.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inhoud niet beschikbaar');return r.json()}).then(C=>{
+fetch('content.json?v=6',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inhoud niet beschikbaar');return r.json()}).then(C=>{
   const p=C.paginas.find(q=>q.slug===document.body.dataset.p)||C.paginas[0],home=p.slug==='home',gallery=C.galerij||[];
   const bySlug=s=>C.paginas.find(q=>q.slug===s);
   document.title=p.menu+' | '+C.naam+' — Hondenfotografie buiten';
@@ -72,9 +72,9 @@ fetch('content.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inho
   // Pages deliberately differ in layout, while using the same editable data.
   const title=el('h1','',p.titel);
   const desc=p.intro?el('p','hero-intro',p.intro):null;
-  const action=home?link('shoots','Ontdek de fotoshoots','knop'):
+  const action=home?link('fotos','Bekijk de foto’s','knop'):
     shootSlugs.includes(p.slug)?link('contact','Ik wil kennismaken','knop'):null;
-  const headCopy=voeg(el('div','hero-copy'),home&&el('p','descriptor',C.merkregel),title,desc,action);
+  const headCopy=voeg(el('div','hero-copy'),home&&el('p','descriptor',C.merkregel),title,desc,p.prijs&&el('p','prijs',p.prijs),action);
   const hero=el('header','hero hero-'+p.slug);
   if(home||['portret','puppy','contact'].includes(p.slug)){
     hero.append(headCopy);
@@ -99,7 +99,7 @@ fetch('content.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inho
     shootSlugs.map(bySlug).filter(Boolean).forEach(q=>{
       const a=link(q.slug,'','shoot-card');
       const im=voeg(el('div','card-image'),foto(q));
-      a.append(im,voeg(el('div','card-copy'),el('h3','',q.menu),el('p','',q.intro),el('span','tekstlink','Meer over deze shoot')));
+      a.append(im,voeg(el('div','card-copy'),el('h3','',q.menu),el('p','',q.intro),q.prijs&&el('p','prijs',q.prijs),el('span','tekstlink','Meer over deze shoot')));
       r.append(a);
     });
     blok('shoots',inner(h2('Een fotoshoot die bij jullie past'),r));
@@ -152,14 +152,11 @@ fetch('content.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inho
 
   switch(p.slug){
     case 'home':
-      if(p.tekst)blok('intro',inner(voeg(el('div','smal'),textBlock())));
-      extra('home-extra');
-      shoots();
       portfolio(true);
+      if(p.tekst)blok('intro',inner(voeg(el('div','smal'),textBlock())));
       about();
-      steps();
-      reviews();
-      faq();break;
+      shoots();
+      reviews();break;
     case 'shoots':
       if(p.tekst)blok('intro compact',inner(voeg(el('div','smal'),textBlock())));
       shoots();
@@ -197,7 +194,7 @@ fetch('content.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inho
   const footer=document.getElementById('footer');
   const footerBrand=link('home','','footer-logo');
   const footerImg=el('img');footerImg.src='logo-licht.svg';footerImg.alt=C.naam;footerBrand.append(footerImg);
-  footer.replaceChildren(inner(voeg(el('div','footer-main'),footerBrand,voeg(el('div','footer-links'),link('home','Home'),link('shoots','Fotoshoots'),link('fotos','Portfolio'),link('contact','Contact'))),voeg(el('div','footer-bottom'),el('span','', '© '+new Date().getFullYear()+' '+C.naam),link('voorwaarden','Algemene voorwaarden'))));
+  footer.replaceChildren(inner(voeg(el('div','footer-main'),footerBrand,voeg(el('div','footer-links'),link('home','Home'),link('shoots','Fotoshoots'),link('fotos','Portfolio'),link('contact','Contact'))),voeg(el('div','footer-bottom'),el('span','', '© '+new Date().getFullYear()+' '+C.naam),C.kvk&&el('span','','KvK '+C.kvk+' (voorbeeld)'),link('voorwaarden','Algemene voorwaarden'))));
 }).catch(err=>{
   console.error(err);
   document.getElementById('m').replaceChildren(voeg(el('section','sec'),h2('De website kon niet worden geladen'),el('p','','Open de bestanden via een webserver zodat content.json geladen kan worden.')));

@@ -4,21 +4,12 @@
     {
       "slug": "home",
       "menu": "Home",
-      "titel": "Jouw hond.\nHelemaal zichzelf.",
+      "titel": "Die blik kent\nniemand zoals jij.",
       "foto": "",
-      "tekst": "<h2>De mooiste herinneringen beginnen buiten</h2><p>Die vertrouwde blik, de vrolijke chaos en de kleine dingen die je hond zo bijzonder maken. Ik leg ze vast op een manier die bij jouw hond past.</p><p>Geen stijve poses, maar een ontspannen moment samen. Met beelden die je ook jaren later nog laten glimlachen.</p>",
+      "tekst": "<h2>Stilzitten hoeft niet</h2><p>Jouw hond mag snuffelen, rennen en eigenwijs zijn. Ik kijk en wacht, tot hij precies zo kijkt als jij hem kent.</p>",
       "stock": "https://images.pexels.com/photos/16902718/pexels-photo-16902718.jpeg?auto=compress&cs=tinysrgb&w=1800",
-      "intro": "Van een stille blik tot oren in de wind. Karaktervolle hondenfoto’s, midden in de natuur.",
-      "blokken": [
-        {
-          "kop": "Oog voor karakter",
-          "tekst": "De concentratie vlak voor een sprong, het licht langs de snorharen of die eigenwijze blik. Juist die kleine details vertellen het verhaal van jouw hond."
-        },
-        {
-          "kop": "Een herinnering voor later",
-          "tekst": "Een foto die niet alleen mooi is om naar te kijken, maar je terugbrengt naar de fijne momenten die jullie samen buiten beleefden."
-        }
-      ],
+      "intro": "Ik leg hem vast: buiten, in zacht licht en op het tempo van je hond. Hondenfotografie in Voorbeelddorp en omgeving.",
+      "blokken": [],
       "alt": "Beagle met een zachte, warme en vervaagde herfstachtergrond",
       "stocklocal": "images/voorbeeld/16902718.jpg"
     },
@@ -46,15 +37,15 @@
     {
       "slug": "portret",
       "menu": "Portretshoot",
-      "titel": "Die blik. Precies die.",
+      "titel": "Kijk hem nou.",
       "foto": "",
-      "tekst": "<p>Ken je dat moment waarop je hond je aankijkt en alles even stil is? Daar ga ik voor. In ongeveer 45 minuten zoek ik met jullie een heerlijk plekje buiten. Je hoort de blaadjes ritselen, je hond snuffelt, jij ontspant, en ondertussen klik ik.</p><p>Jouw hond hoeft niet te kunnen poseren. Dat regel ik met geduld, gekke geluidjes en iets lekkers. Daarna geniet je van 10 bewerkte foto's in je eigen online galerij.</p>",
+      "tekst": "<p>Soms kijkt je hond je aan en is alles even stil. Daar ga ik voor. In ongeveer 45 minuten zoek ik met jullie een heerlijk plekje buiten. Je hoort de blaadjes ritselen, je hond snuffelt, jij ontspant, en ondertussen klik ik.</p><p>Jouw hond hoeft niet te kunnen poseren. Dat regel ik met geduld, gekke geluidjes en iets lekkers. Daarna geniet je van 10 bewerkte foto's in je eigen online galerij.</p>",
       "stock": "https://images.pexels.com/photos/4712296/pexels-photo-4712296.jpeg?auto=compress&cs=tinysrgb&w=1800",
       "intro": "Even rust, mooi natuurlijk licht en alle aandacht voor het karakter van jouw hond.",
       "blokken": [
         {
           "kop": "Zo voelt zo’n uurtje",
-          "tekst": "We beginnen met een rustig rondje. Ik klets wat met jou, je hond kan lekker snuffelen en ondertussen kijk ik al naar de mooiste plekjes en momenten. Merk maar hoe snel de spanning wegzakt."
+          "tekst": "We beginnen met een rustig rondje. Ik klets wat met jou, je hond snuffelt en ik kijk alvast naar de mooiste plekjes. Zo went iedereen aan elkaar."
         },
         {
           "kop": "Waar ik op let",
@@ -66,14 +57,15 @@
       "detailstock": "https://images.pexels.com/photos/36354725/pexels-photo-36354725.jpeg?auto=compress&cs=tinysrgb&w=1800",
       "detailalt": "Profiel van een lichte hond met een warme en onscherpe achtergrond",
       "stocklocal": "images/voorbeeld/4712296.jpg",
-      "detailstocklocal": "images/voorbeeld/36354725.jpg"
+      "detailstocklocal": "images/voorbeeld/36354725.jpg",
+      "prijs": "Vanaf € 149 (voorbeeldprijs)"
     },
     {
       "slug": "actie",
       "menu": "Actieshoot",
       "titel": "Oren in de wind!",
       "foto": "",
-      "tekst": "<p>Hoor je die poten al over het gras roffelen? Tong uit de bek, oren alle kanten op, puur geluk. In ongeveer 60 minuten gooi je, roep je en lach je, en ik vang precies die vliegende momenten.</p><p>Stilzitten? Niet nodig. Je krijgt 15 bewerkte foto's waarbij je de modder bijna weer ruikt.</p>",
+      "tekst": "<p>Hoor je die poten al over het gras roffelen? Tong uit de bek, oren alle kanten op, puur geluk. In ongeveer 60 minuten gooi je, roep je en lach je, en ik vang precies die vliegende momenten.</p><p>Stilzitten? Niet nodig. Je krijgt 15 bewerkte foto's vol vaart, vliegende oren en modderpoten.</p>",
       "stock": "https://images.pexels.com/photos/36397998/pexels-photo-36397998.jpeg?auto=compress&cs=tinysrgb&w=1800",
       "intro": "Rennen, springen en plezier maken. Ik vang de beweging én het karakter.",
       "blokken": [
@@ -91,15 +83,16 @@
       "detailstock": "https://images.pexels.com/photos/9955499/pexels-photo-9955499.jpeg?auto=compress&cs=tinysrgb&w=1800",
       "detailalt": "Vrolijke poedel springt in een sfeervol herfstbos",
       "stocklocal": "images/voorbeeld/36397998.jpg",
-      "detailstocklocal": "images/voorbeeld/9955499.jpg"
+      "detailstocklocal": "images/voorbeeld/9955499.jpg",
+      "prijs": "Vanaf € 169 (voorbeeldprijs)"
     },
     {
       "slug": "puppy",
       "menu": "Puppyshoot",
       "titel": "Nu nog zo klein",
       "foto": "",
-      "tekst": "<p>Ruik je die puppygeur al? Die te grote pootjes, dat scheve oortje, dat plotselinge dutje midden in het spel: straks vertel je erover, en dan is het fijn dat je het ook kunt zien.</p><p>In 30 minuten, met alle pauzes die zo'n hummel wil, leg ik het voor je vast. Ik lever 8 bewerkte foto's om bij weg te smelten.</p>",
-      "stock": "https://images.pexels.com/photos/25643368/pexels-photo-25643368.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "tekst": "<p>Die te grote pootjes, dat scheve oortje, dat plotselinge dutje midden in het spel: straks vertel je erover, en dan is het fijn dat je het ook kunt zien.</p><p>In 30 minuten, met alle pauzes die zo'n hummel wil, leg ik het voor je vast. Ik lever 8 bewerkte foto's om bij weg te smelten.</p>",
+      "stock": "https://images.pexels.com/photos/28945730/pexels-photo-28945730.jpeg?auto=compress&cs=tinysrgb&w=1800",
       "intro": "Die kleine pootjes, nieuwsgierige blik en alle eerste avonturen.",
       "blokken": [
         {
@@ -111,12 +104,13 @@
           "tekst": "Straks is je pup groot. Dan open je deze beelden en weet je weer hoe het voelde om dat kleine hondje in je armen te houden."
         }
       ],
-      "alt": "Zwarte puppy tussen het groen met een zachte bosachtergrond",
+      "alt": "Bruine labradorpup in een bos met zacht zonlicht",
       "detailfoto": "",
-      "detailstock": "https://images.pexels.com/photos/28945730/pexels-photo-28945730.jpeg?auto=compress&cs=tinysrgb&w=1800",
-      "detailalt": "Bruine labradorpup in een bos met zacht zonlicht",
-      "stocklocal": "images/voorbeeld/25643368.jpg",
-      "detailstocklocal": "images/voorbeeld/28945730.jpg"
+      "detailstock": "https://images.pexels.com/photos/25643368/pexels-photo-25643368.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "detailalt": "Zwarte puppy tussen het groen met een zachte bosachtergrond",
+      "stocklocal": "images/voorbeeld/28945730.jpg",
+      "detailstocklocal": "images/voorbeeld/25643368.jpg",
+      "prijs": "Vanaf € 119 (voorbeeldprijs)"
     },
     {
       "slug": "fotos",
@@ -140,7 +134,7 @@
       "menu": "Contact",
       "titel": "Vertel me over je hond",
       "foto": "",
-      "tekst": "<p>Hoe heet je hond? Wat maakt jouw hond blij en wat zou je graag willen vastleggen? Stuur me gerust een berichtje. Ik denk graag met je mee.</p><p><strong>E-mail</strong><br>info@buitenenblik.example<br><strong>Telefoon</strong><br>06 00 00 00 00<br><strong>Regio</strong><br>Voorbeelddorp en omgeving</p>",
+      "tekst": "<p>Hoe heet je hond? Wat maakt jouw hond blij en wat wil je vastleggen? Stuur me gerust een berichtje. Ik denk graag met je mee.</p><p><strong>E-mail</strong><br>info@buitenenblik.example<br><strong>Telefoon</strong><br>06 00 00 00 00<br><strong>Regio</strong><br>Voorbeelddorp en omgeving<br><strong>KvK</strong><br>00000000 (voorbeeld)</p>",
       "stock": "https://images.pexels.com/photos/19675471/pexels-photo-19675471.jpeg?auto=compress&cs=tinysrgb&w=1800",
       "intro": "Een fotoshoot in gedachten, of eerst even kennismaken?",
       "blokken": [
@@ -157,7 +151,7 @@
       "menu": "Voorwaarden",
       "titel": "Algemene voorwaarden",
       "foto": "",
-      "tekst": "<p>Voorbeeldtekst, controleer en pas aan vóór gebruik.</p><p>Annuleren: bij mij kan dat kosteloos tot 48 uur van tevoren. Is het slecht weer, dan zoek ik samen met jou een nieuwe datum.</p><p>Honden: houd je hond aangelijnd waar dat verplicht is. Jij blijft tijdens de shoot verantwoordelijk voor je hond.</p><p>Foto's: je mag ze privé gebruiken. Het auteursrecht blijft bij mij. Ik publiceer ze alleen met jouw toestemming.</p>",
+      "tekst": "<p>Voorbeeldtekst, controleer en pas aan vóór gebruik.</p><p>Annuleren kan kosteloos tot 48 uur van tevoren. Is het slecht weer, dan zoek ik samen met jou een nieuwe datum.</p><p>Honden: houd je hond aangelijnd waar dat verplicht is. Jij blijft tijdens de shoot verantwoordelijk voor je hond.</p><p>Foto's: je mag ze privé gebruiken. Het auteursrecht blijft bij mij. Ik publiceer ze alleen met jouw toestemming.</p>",
       "intro": "",
       "blokken": []
     }
@@ -222,12 +216,12 @@
       "tekst": "Je vertelt me over je hond en je wensen. Samen kiezen we een fijne plek in de natuur."
     },
     {
-      "titel": "Samen naar buiten",
+      "titel": "Naar buiten",
       "tekst": "We nemen de tijd, volgen het tempo van je hond en maken er een ontspannen fotoshoot van."
     },
     {
-      "titel": "Zorgvuldige nabewerking",
-      "tekst": "Ik werk de mooiste beelden zorgvuldig af, met oog voor licht, kleur en alle kleine details."
+      "titel": "Nabewerking",
+      "tekst": "Ik werk de mooiste beelden af, met oog voor licht, kleur en kleine details."
     },
     {
       "titel": "Jouw foto’s",
@@ -249,8 +243,8 @@
     }
   ],
   "slot": {
-    "kop": "Samen naar buiten?",
-    "tekst": "Vertel me over je hond en wat je wilt vastleggen. Dan kijken we samen naar een fijne plek en een passend moment."
+    "kop": "Zullen we naar buiten?",
+    "tekst": "Vertel me over je hond. Dan zoek ik een fijne plek en een passend tijdstip voor jullie."
   },
   "vragen": [
     {
@@ -274,6 +268,7 @@
       "antwoord": "Iets waarin je lekker kunt bukken en knielen. Rustige kleuren zonder grote opdruk staan het mooist."
     }
   ],
-  "merkregel": "Hondenfotografie in de natuur",
-  "werkwijzeKop": "Van kennismaking tot herinnering"
+  "merkregel": "Hondenfotografie buiten",
+  "werkwijzeKop": "Van kennismaking tot herinnering",
+  "kvk": "00000000"
 }

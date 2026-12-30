@@ -285,3 +285,26 @@ footer{padding:38px 0 22px;background:#1f3027;color:#e5e0d4;font-size:14px}
     padding:12px 0 !important;
   }
 }
+
+/* v6: schermvullende openingsfoto en zichtbare hond */
+.prijs{font-weight:700;color:var(--ink);font-size:15px}
+.hero-overlay .prijs{color:var(--ivoor)}
+.card-copy p.prijs{flex:0}
+@media(min-width:651px){
+ .hero-home{display:flex;align-items:center;position:relative;isolation:isolate;min-height:calc(100svh - 108px);max-height:820px;background:#1c1713;color:var(--ivoor)}
+ .hero-home .hero-media{position:absolute;top:0;bottom:0;right:0;width:74%;z-index:-2}
+ .hero-home .hero-photo{object-position:50% 55%}
+ .hero-home:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1c1713 26%,rgba(28,23,19,.85) 38%,rgba(28,23,19,0) 66%)}
+ .hero-home .hero-copy{max-width:620px}
+ .hero-home h1,.hero-home .hero-intro,.hero-home .descriptor{color:var(--ivoor)}
+ .hero-home h1{font-size:clamp(48px,5.4vw,80px)}
+ .hero-home .knop{background:var(--ivoor);color:var(--ink);border-color:var(--ivoor)}
+ .hero-actie:after,.hero-shoots:after{background:linear-gradient(90deg,#17221a 0%,rgba(23,34,26,.88) 25%,rgba(23,34,26,.3) 46%,rgba(23,34,26,0) 70%)}
+ .hero-puppy .hero-media{max-width:520px}
+}
+@media(max-width:650px){
+ .hero-home .hero-media,.hero-puppy .hero-media{order:-1}
+ .hero-puppy .hero-media{margin:24px auto 0}
+ .hero-home h1{font-size:46px}
+}
+@media(min-width:901px){.hero-home .hero-copy{max-width:700px}.hero-home h1{max-width:none;font-size:clamp(48px,4.9vw,74px)}}

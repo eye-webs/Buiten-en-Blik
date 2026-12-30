@@ -10,6 +10,7 @@ content:
     fields:
       - {name: naam, label: Naam van de fotograaf / website, type: string}
       - {name: merkregel, label: Merkregel, type: string}
+      - {name: kvk, label: KvK-nummer, type: string}
       - name: paginas
         label: Pagina's
         type: object
@@ -18,6 +19,7 @@ content:
           - {name: slug, type: string, hidden: true}
           - {name: menu, label: Naam in menu, type: string}
           - {name: titel, label: Kop, type: string}
+          - {name: prijs, label: Prijsregel (shoots), type: string}
           - {name: foto, label: Eigen foto, type: image}
           - {name: stock, type: string, hidden: true}
           - {name: stocklocal, type: string, hidden: true}

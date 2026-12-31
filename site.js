@@ -144,10 +144,19 @@ fetch('content.json?v=6',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Inho
     blok('faq',inner(voeg(el('div','faq-grid'),h2('Veelgestelde vragen'),lijst)));
   };
   const reviews=()=>{
-    if(!C.reviews?.length)return;
+    // Reviews remain a content block of the homepage, not a separate page.
+    const items=(Array.isArray(C.reviews)?C.reviews:[]).filter(x=>x&&typeof x.tekst==='string'&&x.tekst.trim());
+    if(!items.length)return;
     const r=el('div','reviews');
-    C.reviews.forEach(x=>r.append(voeg(el('figure'),el('blockquote','',x.tekst),el('figcaption','',x.naam))));
-    blok('reviews-section',inner(h2('Ervaringen'),r));
+    r.dataset.count=String(items.length);
+    items.forEach(x=>{
+      const card=el('figure','review-card');
+      card.append(el('blockquote','',x.tekst));
+      if(typeof x.naam==='string'&&x.naam.trim())card.append(el('figcaption','',x.naam));
+      r.append(card);
+    });
+    const heading=h2('Ervaringen');heading.id='ervaringen-kop';
+    blok('reviews-section',inner(heading,r)).setAttribute('aria-labelledby',heading.id);
   };
 
   switch(p.slug){

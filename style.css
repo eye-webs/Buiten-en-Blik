@@ -308,3 +308,16 @@ footer{padding:38px 0 22px;background:#1f3027;color:#e5e0d4;font-size:14px}
  .hero-home h1{font-size:46px}
 }
 @media(min-width:901px){.hero-home .hero-copy{max-width:700px}.hero-home h1{max-width:none;font-size:clamp(48px,4.9vw,74px)}}
+
+/* Ervaringen: one content block, flexible count, balanced last row. */
+.reviews-section{background:var(--ivoor)}
+.reviews-section h2{text-align:center}
+.reviews-section .reviews{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:24px}
+.reviews-section .review-card{flex:0 1 calc((100% - 48px)/3);min-width:0;max-width:440px;margin:0;padding:30px 28px;background:var(--warm);border:0;border-top:2px solid var(--brons);display:flex;flex-direction:column;overflow-wrap:anywhere}
+.reviews-section .review-card::before{content:"\201C";font:400 64px/.7 Cormorant,Georgia,serif;color:var(--brons);margin:8px 0 14px}
+.reviews-section .review-card blockquote{margin:0 0 20px;white-space:pre-line}
+.reviews-section .review-card figcaption{border-top:1px solid var(--lijn);padding-top:13px;font-size:14px}
+.reviews-section .reviews[data-count="1"] .review-card{flex-basis:100%;max-width:650px}
+.reviews-section .reviews[data-count="2"] .review-card,.reviews-section .reviews[data-count="4"] .review-card{flex-basis:calc((100% - 24px)/2);max-width:520px}
+@media(min-width:651px) and (max-width:900px){.reviews-section .reviews .review-card{flex-basis:calc((100% - 24px)/2);max-width:520px}.reviews-section .reviews[data-count="1"] .review-card{flex-basis:100%;max-width:650px}}
+@media(max-width:650px){.reviews-section .reviews{gap:16px}.reviews-section .reviews .review-card{flex-basis:100%;max-width:100%;padding:24px 22px}}
